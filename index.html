@@ -1,0 +1,70 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Luka Janicijevic — Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<h1 id="myName">Luka Janicijevic</h1>
+<p class="subtitle">Junior Web Developer</p>
+</div>
+</header>
+
+
+<main class="container">
+<section id="about">
+<h2>O meni</h2>
+<p>Zdravo! Ja sam početnik u web razvoju. Učim HTML, CSS i JavaScript i pravim svoj prvi portfolio, jebem nikolu filipovica u dupe.</p>
+</section>
+
+
+<section id="projects">
+<h2>Projekti</h2>
+<div class="projects-grid">
+<article class="card">
+<h3>Portfolio</h3>
+<p>Osnovni portfolio sa informacijama i kontakt formom.</p>
+</article>
+<article class="card">
+<h3>To-Do lista</h3>
+<p>Jednostavna aplikacija za pravljenje zadataka u browseru.</p>
+</article>
+<article class="card">
+<h3>Vreme App</h3>
+<p>Primer sa API pozivom (kasnije naučiš fetch).</p>
+</article>
+</div>
+</section>
+
+
+<section id="contact">
+<h2>Kontakt</h2>
+<form id="contactForm">
+<label for="name">Ime</label>
+<input id="name" type="text" required />
+
+
+<label for="email">Email</label>
+<input id="email" type="email" required />
+
+
+<label for="message">Poruka</label>
+<textarea id="message" rows="4" required></textarea>
+
+
+<button type="submit">Pošalji poruku</button>
+</form>
+<p id="formMsg" class="hidden"></p>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">© <span id="year"></span> Ime Prezime</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
